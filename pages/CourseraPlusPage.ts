@@ -13,4 +13,15 @@ export class CourseraPlusPage {
       await locator.nth(4).textContent(),
     ];
   }
+
+ async getPlan() {
+  const elements = await this.page.locator('.css-1q3e93m').all();
+  const texts: string[] = [];
+  for (const el of elements) {
+    const text = await el.textContent();
+    if (text) texts.push(text.trim());
+  }
+  return texts;
+}
+
 }

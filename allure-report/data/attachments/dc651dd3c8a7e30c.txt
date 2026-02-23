@@ -1,3 +1,0 @@
-[LOG]: Scenario started3
-[LOG]: Please enter your work email address
-[LOG]: Scenario finished3

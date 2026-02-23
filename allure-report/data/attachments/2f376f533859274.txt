@@ -1,2 +1,0 @@
-[LOG]: Scenario started3
-[LOG]: Scenario finished3

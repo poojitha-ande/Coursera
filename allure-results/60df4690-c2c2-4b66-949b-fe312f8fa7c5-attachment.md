@@ -1,0 +1,1255 @@
+# Page snapshot
+
+```yaml
+- generic [ref=e1]:
+  - generic [ref=e4]:
+    - generic [ref=e6]:
+      - link [ref=e7] [cursor=pointer]:
+        - /url: "#main"
+        - generic [ref=e8]: Skip to main content
+      - navigation [ref=e9]:
+        - navigation [ref=e15]:
+          - list [ref=e16]:
+            - listitem [ref=e17]:
+              - link [ref=e18]:
+                - /url: https://www.coursera.org/
+                - generic [ref=e19]: For Individuals
+            - listitem [ref=e20]:
+              - link [ref=e21]:
+                - /url: https://www.coursera.org/business?utm_content=corp-to-home-for-enterprise&utm_campaign=website&utm_medium=coursera&utm_source=header&utm_term=b-out
+                - generic [ref=e22]: For Businesses
+            - listitem [ref=e23]:
+              - link [ref=e24]:
+                - /url: https://www.coursera.org/campus?utm_content=corp-to-landing-for-campus&utm_campaign=website&utm_medium=coursera&utm_source=header&utm_term=b-out
+                - generic [ref=e25]: For Universities
+            - listitem [ref=e26]:
+              - link [ref=e27]:
+                - /url: https://www.coursera.org/government?utm_content=corp-to-landing-for-government&utm_campaign=website&utm_medium=coursera&utm_source=header&utm_term=b-out
+                - generic [ref=e28]: For Governments
+        - generic [ref=e32]:
+          - generic [ref=e33]:
+            - link [ref=e35]:
+              - /url: /
+              - img [ref=e38]
+            - button [ref=e43] [cursor=pointer]:
+              - generic [ref=e44]:
+                - text: Explore
+                - img [ref=e46]
+            - button [ref=e49] [cursor=pointer]:
+              - generic [ref=e50]: Degrees
+          - search [ref=e54]:
+            - generic [ref=e58]:
+              - combobox [ref=e59]: Language Learning
+              - button [ref=e62] [cursor=pointer]:
+                - img [ref=e63]
+              - group
+          - generic [ref=e65]:
+            - button [ref=e67] [cursor=pointer]:
+              - generic [ref=e68]: Log In
+            - button [ref=e70] [cursor=pointer]:
+              - generic [ref=e71]: Join for Free
+    - main [ref=e72]:
+      - region [ref=e79]:
+        - generic [ref=e82]:
+          - generic [ref=e85]:
+            - generic [ref=e86]: "More to explore:"
+            - generic [ref=e89]:
+              - button [ref=e91] [cursor=pointer]:
+                - generic [ref=e92]: learn english
+              - button [ref=e94] [cursor=pointer]:
+                - generic [ref=e95]: japanese in language learning
+              - button [ref=e97] [cursor=pointer]:
+                - generic [ref=e98]: french language in language learning
+              - button [ref=e100] [cursor=pointer]:
+                - generic [ref=e101]: selling skills in language learning
+              - button [ref=e103] [cursor=pointer]:
+                - generic [ref=e104]: digital marketing in language learning
+              - button [ref=e106] [cursor=pointer]:
+                - generic [ref=e107]: hsk in language learning
+              - button [ref=e109] [cursor=pointer]:
+                - generic [ref=e110]: mandarin language learning
+              - button [ref=e112] [cursor=pointer]:
+                - generic [ref=e113]: tesol in language learning
+              - button [ref=e115] [cursor=pointer]:
+                - generic [ref=e116]: yonsei university in language learning
+              - button [ref=e118] [cursor=pointer]:
+                - generic [ref=e119]: idiomas in language learning
+          - separator [ref=e121]
+          - generic [ref=e124]:
+            - heading [level=2] [ref=e129]:
+              - generic [ref=e130]: Results for "Language Learning"
+            - generic [ref=e135]:
+              - button [ref=e136] [cursor=pointer]:
+                - img [ref=e138]
+                - generic [ref=e140]: Filter & Sort
+                - generic [ref=e141]: (1)
+              - separator [ref=e142]
+              - generic [ref=e143]:
+                - button [ref=e145] [cursor=pointer]:
+                  - generic [ref=e146]: Topic
+                  - img [ref=e148]
+                - button [ref=e151] [cursor=pointer]:
+                  - generic [ref=e152]: Duration
+                  - img [ref=e154]
+                - button [ref=e157] [cursor=pointer]:
+                  - generic [ref=e158]: Learning Product
+                  - img [ref=e160]
+                - button [ref=e163] [cursor=pointer]:
+                  - generic [ref=e164]: French
+                  - img [ref=e166]
+                - button [ref=e169] [cursor=pointer]:
+                  - generic [ref=e170]: Level
+                  - img [ref=e172]
+                - generic [ref=e174]:
+                  - button [ref=e175] [cursor=pointer]:
+                    - img [ref=e178]
+                    - generic [ref=e181]: Language Learning Skills
+                    - img [ref=e183]
+                  - button [ref=e185] [cursor=pointer]:
+                    - img [ref=e188]
+                    - generic [ref=e191]: Cultural Awareness in Language Learning
+                    - img [ref=e193]
+              - button [ref=e195] [cursor=pointer]:
+                - generic [ref=e196]: Clear all
+            - region [ref=e197]:
+              - generic [ref=e199]:
+                - list [ref=e200]:
+                  - listitem [ref=e201]:
+                    - generic [ref=e206] [cursor=pointer]:
+                      - generic [ref=e211]:
+                        - generic [ref=e212]:
+                          - img [ref=e213]
+                          - generic [ref=e215]: "Status: Fully Translated"
+                          - generic [ref=e216]: Fully Translated
+                        - generic [ref=e217]:
+                          - generic [ref=e218]: "Status: Preview"
+                          - generic [ref=e219]: Preview
+                      - generic [ref=e220]:
+                        - generic [ref=e221]:
+                          - paragraph [ref=e227]: Università di Napoli Federico II
+                          - link [ref=e229]:
+                            - /url: /learn/french-beginner
+                            - heading [level=3] [ref=e230]: Français Débutant A1
+                        - generic [ref=e231]:
+                          - generic [ref=e232]:
+                            - meter [ref=e233]:
+                              - img [ref=e234]
+                              - generic [ref=e236]: "3.9"
+                              - generic [ref=e237]: Rating, 3.9 out of 5 stars
+                            - generic [ref=e238]: ·
+                            - generic [ref=e239]: 39 reviews
+                          - paragraph [ref=e241]: Beginner · Course · 1 - 3 Months
+                  - listitem [ref=e242]:
+                    - generic [ref=e247] [cursor=pointer]:
+                      - generic [ref=e250]:
+                        - generic [ref=e251]:
+                          - img [ref=e252]
+                          - generic [ref=e254]: "Status: Subtitles"
+                          - generic [ref=e255]: Subtitles
+                        - generic [ref=e256]:
+                          - generic [ref=e257]: "Status: Preview"
+                          - generic [ref=e258]: Preview
+                      - generic [ref=e259]:
+                        - generic [ref=e260]:
+                          - paragraph [ref=e266]: Yonsei University
+                          - link [ref=e268]:
+                            - /url: /learn/learn-korean
+                            - heading [level=3] [ref=e269]: First Step Korean
+                        - paragraph [ref=e272]:
+                          - strong [ref=e273]: "Skills you'll gain:"
+                          - text: Language Competency, Grammar, Writing, Vocabulary, Literacy, Culture
+                        - generic [ref=e274]:
+                          - generic [ref=e275]:
+                            - meter [ref=e276]:
+                              - img [ref=e277]
+                              - generic [ref=e279]: "4.9"
+                              - generic [ref=e280]: Rating, 4.9 out of 5 stars
+                            - generic [ref=e281]: ·
+                            - generic [ref=e282]: 53K reviews
+                          - paragraph [ref=e284]: Beginner · Course · 1 - 3 Months
+                  - listitem [ref=e285]:
+                    - generic [ref=e290] [cursor=pointer]:
+                      - generic [ref=e293]:
+                        - generic [ref=e294]:
+                          - img [ref=e295]
+                          - generic [ref=e297]: "Status: Subtitles"
+                          - generic [ref=e298]: Subtitles
+                        - generic [ref=e299]:
+                          - generic [ref=e300]: "Status: Free Trial"
+                          - generic [ref=e301]: Free Trial
+                      - generic [ref=e302]:
+                        - generic [ref=e303]:
+                          - paragraph [ref=e309]: University of California, Irvine
+                          - link [ref=e311]:
+                            - /url: /specializations/learn-english-beginning-grammar
+                            - heading [level=3] [ref=e312]: "Learn English: Beginning Grammar"
+                        - paragraph [ref=e315]:
+                          - strong [ref=e316]: "Skills you'll gain:"
+                          - text: Grammar, Vocabulary, English Language, Language Learning, Language Competency
+                        - generic [ref=e317]:
+                          - generic [ref=e318]:
+                            - meter [ref=e319]:
+                              - img [ref=e320]
+                              - generic [ref=e322]: "4.9"
+                              - generic [ref=e323]: Rating, 4.9 out of 5 stars
+                            - generic [ref=e324]: ·
+                            - generic [ref=e325]: 5.1K reviews
+                          - paragraph [ref=e327]: Beginner · Specialization · 1 - 3 Months
+                  - listitem [ref=e328]:
+                    - generic [ref=e333] [cursor=pointer]:
+                      - generic [ref=e336]:
+                        - generic [ref=e337]:
+                          - img [ref=e338]
+                          - generic [ref=e340]: "Status: Fully Translated"
+                          - generic [ref=e341]: Fully Translated
+                        - generic [ref=e342]:
+                          - generic [ref=e343]: "Status: Preview"
+                          - generic [ref=e344]: Preview
+                      - generic [ref=e345]:
+                        - generic [ref=e346]:
+                          - paragraph [ref=e352]: École Polytechnique
+                          - link [ref=e354]:
+                            - /url: /learn/etudier-en-france
+                            - heading [level=3] [ref=e355]: "Étudier en France: French Intermediate course B1-B2"
+                        - paragraph [ref=e358]:
+                          - strong [ref=e359]: "Skills you'll gain:"
+                          - text: Language Competency, Oral Comprehension, Language Learning, Grammar, Intercultural Competence, Higher Education, Oral Expression, Vocabulary, Writing
+                        - generic [ref=e360]:
+                          - generic [ref=e361]:
+                            - meter [ref=e362]:
+                              - img [ref=e363]
+                              - generic [ref=e365]: "4.8"
+                              - generic [ref=e366]: Rating, 4.8 out of 5 stars
+                            - generic [ref=e367]: ·
+                            - generic [ref=e368]: 5.2K reviews
+                          - paragraph [ref=e370]: Intermediate · Course · 1 - 3 Months
+                  - listitem [ref=e371]:
+                    - generic [ref=e376] [cursor=pointer]:
+                      - generic [ref=e379]:
+                        - generic [ref=e380]:
+                          - img [ref=e381]
+                          - generic [ref=e383]: "Status: Subtitles"
+                          - generic [ref=e384]: Subtitles
+                        - generic [ref=e385]:
+                          - generic [ref=e386]: "Status: Free Trial"
+                          - generic [ref=e387]: Free Trial
+                      - generic [ref=e388]:
+                        - generic [ref=e389]:
+                          - paragraph [ref=e395]: University of California, Davis
+                          - link [ref=e397]:
+                            - /url: /specializations/learn-spanish
+                            - heading [level=3] [ref=e398]: "Learn Spanish: Basic Spanish Vocabulary"
+                        - paragraph [ref=e401]:
+                          - strong [ref=e402]: "Skills you'll gain:"
+                          - text: Peer Review, Language Learning, Spanish Language, Oral Expression, Grammar, Oral Comprehension, Vocabulary, Culture, Writing and Editing, Language Competency, Research, Writing
+                        - generic [ref=e403]:
+                          - generic [ref=e404]:
+                            - meter [ref=e405]:
+                              - img [ref=e406]
+                              - generic [ref=e408]: "4.5"
+                              - generic [ref=e409]: Rating, 4.5 out of 5 stars
+                            - generic [ref=e410]: ·
+                            - generic [ref=e411]: 3.7K reviews
+                          - paragraph [ref=e413]: Beginner · Specialization · 3 - 6 Months
+                  - listitem [ref=e414]:
+                    - generic [ref=e419] [cursor=pointer]:
+                      - generic [ref=e422]:
+                        - generic [ref=e423]:
+                          - img [ref=e424]
+                          - generic [ref=e426]: "Status: Subtitles"
+                          - generic [ref=e427]: Subtitles
+                        - generic [ref=e428]:
+                          - generic [ref=e429]: "Status: Free Trial"
+                          - generic [ref=e430]: Free Trial
+                      - generic [ref=e431]:
+                        - generic [ref=e432]:
+                          - paragraph [ref=e438]: Università di Napoli Federico II
+                          - link [ref=e440]:
+                            - /url: /specializations/english-intermediate-b1
+                            - heading [level=3] [ref=e441]: English Intermediate B1
+                        - paragraph [ref=e444]:
+                          - strong [ref=e445]: "Skills you'll gain:"
+                          - text: Presentations, Oral Expression, Business Communication, Business Correspondence, English Language, Verbal Communication Skills, Negotiation, Business Writing, Interviewing Skills, Data Visualization, Writing, Communication, Vocabulary, Social Skills, Language Learning, Interpersonal Communications, Stress Management, Education and Training, Higher Education, Medical Terminology
+                        - generic [ref=e446]:
+                          - generic [ref=e447]:
+                            - meter [ref=e448]:
+                              - img [ref=e449]
+                              - generic [ref=e451]: "4.6"
+                              - generic [ref=e452]: Rating, 4.6 out of 5 stars
+                            - generic [ref=e453]: ·
+                            - generic [ref=e454]: 463 reviews
+                          - paragraph [ref=e456]: Intermediate · Specialization · 3 - 6 Months
+                - generic [ref=e460]:
+                  - heading [level=2] [ref=e461]: What brings you to Coursera today?
+                  - generic [ref=e462]:
+                    - generic [ref=e463]:
+                      - img [ref=e465]
+                      - button [ref=e467] [cursor=pointer]
+                      - paragraph [ref=e469]: Start my career
+                    - generic [ref=e470]:
+                      - img [ref=e472]
+                      - button [ref=e474] [cursor=pointer]
+                      - paragraph [ref=e476]: Change my career
+                    - generic [ref=e477]:
+                      - img [ref=e479]
+                      - button [ref=e481] [cursor=pointer]
+                      - paragraph [ref=e483]: Grow in my current role
+                    - generic [ref=e484]:
+                      - img [ref=e486]
+                      - button [ref=e488] [cursor=pointer]
+                      - paragraph [ref=e490]: Explore topics outside of work
+                - list [ref=e491]:
+                  - listitem [ref=e492]:
+                    - generic [ref=e497] [cursor=pointer]:
+                      - generic [ref=e502]:
+                        - generic [ref=e503]:
+                          - img [ref=e504]
+                          - generic [ref=e506]: "Status: Subtitles"
+                          - generic [ref=e507]: Subtitles
+                        - generic [ref=e508]:
+                          - generic [ref=e509]: "Status: Free Trial"
+                          - generic [ref=e510]: Free Trial
+                      - generic [ref=e511]:
+                        - generic [ref=e512]:
+                          - paragraph [ref=e518]: Shanghai Jiao Tong University
+                          - link [ref=e520]:
+                            - /url: /specializations/learn-mandarin
+                            - heading [level=3] [ref=e521]: Learn Mandarin Chinese
+                        - paragraph [ref=e524]:
+                          - strong [ref=e525]: "Skills you'll gain:"
+                          - text: Oral Comprehension, Language Learning, Cultural Sensitivity, Cultural Diversity, Culture, Vocabulary, Language Competency, Grammar
+                        - generic [ref=e526]:
+                          - generic [ref=e527]:
+                            - meter [ref=e528]:
+                              - img [ref=e529]
+                              - generic [ref=e531]: "4.8"
+                              - generic [ref=e532]: Rating, 4.8 out of 5 stars
+                            - generic [ref=e533]: ·
+                            - generic [ref=e534]: 1.7K reviews
+                          - paragraph [ref=e536]: Beginner · Specialization · 3 - 6 Months
+                  - listitem [ref=e537]:
+                    - link [ref=e539] [cursor=pointer]:
+                      - /url: /professional-certificates/google-ai
+                      - generic [ref=e540]:
+                        - heading [level=2] [ref=e542]: The Google AI Certificate that powers your career
+                        - link [ref=e544]:
+                          - /url: /professional-certificates/google-ai
+                          - generic [ref=e545]: Enroll now
+                  - listitem [ref=e547]:
+                    - generic [ref=e552] [cursor=pointer]:
+                      - generic [ref=e557]:
+                        - generic [ref=e558]:
+                          - img [ref=e559]
+                          - generic [ref=e561]: "Status: Subtitles"
+                          - generic [ref=e562]: Subtitles
+                        - generic [ref=e563]:
+                          - generic [ref=e564]: "Status: Free"
+                          - generic [ref=e565]: Free
+                      - generic [ref=e566]:
+                        - generic [ref=e567]:
+                          - paragraph [ref=e573]: Georgia Institute of Technology
+                          - link [ref=e575]:
+                            - /url: /learn/lesson-small-talk-and-conversational-vocabulary
+                            - heading [level=3] [ref=e576]: Lesson | Small Talk & Conversational Vocabulary
+                        - paragraph [ref=e579]:
+                          - strong [ref=e580]: "Skills you'll gain:"
+                          - text: Vocabulary, Verbal Communication Skills, English Language, Professionalism, Interpersonal Communications, Communication
+                        - generic [ref=e581]:
+                          - generic [ref=e582]:
+                            - meter [ref=e583]:
+                              - img [ref=e584]
+                              - generic [ref=e586]: "4.3"
+                              - generic [ref=e587]: Rating, 4.3 out of 5 stars
+                            - generic [ref=e588]: ·
+                            - generic [ref=e589]: 1.3K reviews
+                          - paragraph [ref=e591]: Mixed · Course · 1 - 4 Weeks
+                  - listitem [ref=e592]:
+                    - generic [ref=e597] [cursor=pointer]:
+                      - generic [ref=e602]:
+                        - generic [ref=e603]:
+                          - img [ref=e604]
+                          - generic [ref=e606]: "Status: Subtitles"
+                          - generic [ref=e607]: Subtitles
+                        - generic [ref=e608]:
+                          - generic [ref=e609]: "Status: Free Trial"
+                          - generic [ref=e610]: Free Trial
+                      - generic [ref=e611]:
+                        - generic [ref=e612]:
+                          - paragraph [ref=e618]: Arizona State University
+                          - link [ref=e620]:
+                            - /url: /specializations/tesol
+                            - heading [level=3] [ref=e621]: "TESOL Certificate, Part 1: Teach English Now!"
+                        - paragraph [ref=e624]:
+                          - strong [ref=e625]: "Skills you'll gain:"
+                          - text: Digital pedagogy, Oral Expression, Train The Trainer, Vocabulary, Design Elements And Principles, Design Strategies, English Language, Language Learning, Verbal Communication Skills, Public Speaking, Grammar
+                        - generic [ref=e626]:
+                          - generic [ref=e627]:
+                            - meter [ref=e628]:
+                              - img [ref=e629]
+                              - generic [ref=e631]: "4.9"
+                              - generic [ref=e632]: Rating, 4.9 out of 5 stars
+                            - generic [ref=e633]: ·
+                            - generic [ref=e634]: 20K reviews
+                          - paragraph [ref=e636]: Beginner · Specialization · 3 - 6 Months
+                  - listitem [ref=e637]:
+                    - generic [ref=e642] [cursor=pointer]:
+                      - generic [ref=e647]:
+                        - generic [ref=e648]:
+                          - img [ref=e649]
+                          - generic [ref=e651]: "Status: Subtitles"
+                          - generic [ref=e652]: Subtitles
+                        - generic [ref=e653]:
+                          - generic [ref=e654]: "Status: Free Trial"
+                          - generic [ref=e655]: Free Trial
+                      - generic [ref=e656]:
+                        - generic [ref=e657]:
+                          - paragraph [ref=e663]: Arizona State University
+                          - link [ref=e665]:
+                            - /url: /professional-certificates/arizona-state-university-tesol
+                            - heading [level=3] [ref=e666]: Arizona State University TESOL
+                        - paragraph [ref=e669]:
+                          - strong [ref=e670]: "Skills you'll gain:"
+                          - text: Oral Comprehension, Learning Management Systems, Education Software and Technology, Digital pedagogy, Oral Expression, Teaching, Literacy, Train The Trainer, Technology Strategies, Grammar, English Language, Language Competency, Vocabulary, Design Elements And Principles, Design Strategies, Language Learning, digital literacy, Verbal Communication Skills, Public Speaking, Innovation
+                        - generic [ref=e671]:
+                          - generic [ref=e672]:
+                            - meter [ref=e673]:
+                              - img [ref=e674]
+                              - generic [ref=e676]: "4.9"
+                              - generic [ref=e677]: Rating, 4.9 out of 5 stars
+                            - generic [ref=e678]: ·
+                            - generic [ref=e679]: 22K reviews
+                          - paragraph [ref=e681]: Beginner · Professional Certificate · 3 - 6 Months
+                  - listitem [ref=e682]:
+                    - generic [ref=e687] [cursor=pointer]:
+                      - generic [ref=e692]:
+                        - generic [ref=e693]:
+                          - img [ref=e694]
+                          - generic [ref=e696]: "Status: Subtitles"
+                          - generic [ref=e697]: Subtitles
+                        - generic [ref=e698]:
+                          - generic [ref=e699]: "Status: Free Trial"
+                          - generic [ref=e700]: Free Trial
+                      - generic [ref=e701]:
+                        - generic [ref=e702]:
+                          - paragraph [ref=e708]: Tsinghua University
+                          - link [ref=e710]:
+                            - /url: /specializations/learn-english
+                            - heading [level=3] [ref=e711]: Learn English
+                        - paragraph [ref=e714]:
+                          - strong [ref=e715]: "Skills you'll gain:"
+                          - text: Intercultural Competence, Cultural Diversity, Mental Health, Learning Strategies, Culture, Emotional Intelligence, Liberal Arts, English Language, Social Sciences, Literacy, Language Learning, Economics, Interpersonal Communications, Empathy, Psychology, Writing, Research, Business Management, Communication Strategies, Oral Comprehension
+                        - generic [ref=e716]:
+                          - generic [ref=e717]:
+                            - meter [ref=e718]:
+                              - img [ref=e719]
+                              - generic [ref=e721]: "4.3"
+                              - generic [ref=e722]: Rating, 4.3 out of 5 stars
+                            - generic [ref=e723]: ·
+                            - generic [ref=e724]: 992 reviews
+                          - paragraph [ref=e726]: Beginner · Specialization · 3 - 6 Months
+              - list [ref=e729]:
+                - listitem [ref=e730]:
+                  - generic [ref=e735] [cursor=pointer]:
+                    - generic [ref=e740]:
+                      - generic [ref=e741]:
+                        - img [ref=e742]
+                        - generic [ref=e744]: "Status: Subtitles"
+                        - generic [ref=e745]: Subtitles
+                      - generic [ref=e746]:
+                        - generic [ref=e747]: "Status: Free Trial"
+                        - generic [ref=e748]: Free Trial
+                    - generic [ref=e749]:
+                      - generic [ref=e750]:
+                        - paragraph [ref=e756]: University of California, Irvine
+                        - link [ref=e758]:
+                          - /url: /specializations/speaklistenenglish
+                          - heading [level=3] [ref=e759]: "Learn English: Advanced Academic Speaking and Listening"
+                      - paragraph [ref=e762]:
+                        - strong [ref=e763]: "Skills you'll gain:"
+                        - text: Verbal Communication Skills, Presentations, Public Speaking, Discussion Facilitation, Non-Verbal Communication, Oral Comprehension, English Language, Peer Review, Active Listening, Communication, Social Skills, Constructive Feedback, Interpersonal Communications, Persuasive Communication, Driving engagement, Student Engagement, Collaboration, Planning, Critical Thinking, Vocabulary
+                      - generic [ref=e764]:
+                        - generic [ref=e765]:
+                          - meter [ref=e766]:
+                            - img [ref=e767]
+                            - generic [ref=e769]: "4.5"
+                            - generic [ref=e770]: Rating, 4.5 out of 5 stars
+                          - generic [ref=e771]: ·
+                          - generic [ref=e772]: 1.4K reviews
+                        - paragraph [ref=e774]: Intermediate · Specialization · 3 - 6 Months
+    - contentinfo [ref=e775]:
+      - contentinfo [ref=e776]:
+        - paragraph [ref=e778]: Coursera Footer
+        - generic [ref=e781]:
+          - generic [ref=e782]:
+            - heading [level=2] [ref=e783]: Skills
+            - list [ref=e784]:
+              - listitem [ref=e785]:
+                - link [ref=e786]:
+                  - /url: https://www.coursera.org/courses?query=artificial%20intelligence
+                  - text: Artificial Intelligence (AI)
+              - listitem [ref=e787]:
+                - link [ref=e788]:
+                  - /url: https://www.coursera.org/courses?query=cybersecurity
+                  - text: Cybersecurity
+              - listitem [ref=e789]:
+                - link [ref=e790]:
+                  - /url: https://www.coursera.org/courses?query=data%20analytics
+                  - text: Data Analytics
+              - listitem [ref=e791]:
+                - link [ref=e792]:
+                  - /url: https://www.coursera.org/courses?query=digital%20marketing
+                  - text: Digital Marketing
+              - listitem [ref=e793]:
+                - link [ref=e794]:
+                  - /url: https://www.coursera.org/courses?query=english%20speaking
+                  - text: English Speaking
+              - listitem [ref=e795]:
+                - link [ref=e796]:
+                  - /url: https://www.coursera.org/courses?query=generative%20ai
+                  - text: Generative AI (GenAI)
+              - listitem [ref=e797]:
+                - link [ref=e798]:
+                  - /url: https://www.coursera.org/courses?query=microsoft%20excel
+                  - text: Microsoft Excel
+              - listitem [ref=e799]:
+                - link [ref=e800]:
+                  - /url: https://www.coursera.org/courses?query=microsoft%20power%20bi
+                  - text: Microsoft Power BI
+              - listitem [ref=e801]:
+                - link [ref=e802]:
+                  - /url: https://www.coursera.org/courses?query=project%20management
+                  - text: Project Management
+              - listitem [ref=e803]:
+                - link [ref=e804]:
+                  - /url: https://www.coursera.org/courses?query=python
+                  - text: Python
+          - generic [ref=e805]:
+            - heading [level=2] [ref=e806]: Certificates & Programs
+            - list [ref=e807]:
+              - listitem [ref=e808]:
+                - link [ref=e809]:
+                  - /url: https://www.coursera.org/professional-certificates/google-cybersecurity
+                  - text: Google Cybersecurity Certificate
+              - listitem [ref=e810]:
+                - link [ref=e811]:
+                  - /url: https://www.coursera.org/professional-certificates/google-data-analytics
+                  - text: Google Data Analytics Certificate
+              - listitem [ref=e812]:
+                - link [ref=e813]:
+                  - /url: https://www.coursera.org/professional-certificates/google-it-support
+                  - text: Google IT Support Certificate
+              - listitem [ref=e814]:
+                - link [ref=e815]:
+                  - /url: https://www.coursera.org/professional-certificates/google-project-management
+                  - text: Google Project Management Certificate
+              - listitem [ref=e816]:
+                - link [ref=e817]:
+                  - /url: https://www.coursera.org/professional-certificates/google-ux-design
+                  - text: Google UX Design Certificate
+              - listitem [ref=e818]:
+                - link [ref=e819]:
+                  - /url: https://www.coursera.org/professional-certificates/ibm-data-analyst
+                  - text: IBM Data Analyst Certificate
+              - listitem [ref=e820]:
+                - link [ref=e821]:
+                  - /url: https://www.coursera.org/professional-certificates/ibm-data-science
+                  - text: IBM Data Science Certificate
+              - listitem [ref=e822]:
+                - link [ref=e823]:
+                  - /url: https://www.coursera.org/specializations/machine-learning-introduction
+                  - text: Machine Learning Certificate
+              - listitem [ref=e824]:
+                - link [ref=e825]:
+                  - /url: https://www.coursera.org/professional-certificates/microsoft-power-bi-data-analyst
+                  - text: Microsoft Power BI Data Analyst Certificate
+              - listitem [ref=e826]:
+                - link [ref=e827]:
+                  - /url: https://www.coursera.org/specializations/ui-ux-design
+                  - text: UI / UX Design Certificate
+          - generic [ref=e828]:
+            - heading [level=2] [ref=e829]: Industries & Careers
+            - list [ref=e830]:
+              - listitem [ref=e831]:
+                - link [ref=e832]:
+                  - /url: https://www.coursera.org/courses?query=business&topic=Business
+                  - text: Business
+              - listitem [ref=e833]:
+                - link [ref=e834]:
+                  - /url: https://www.coursera.org/courses?query=computer%20science&topic=Computer%20Science
+                  - text: Computer Science
+              - listitem [ref=e835]:
+                - link [ref=e836]:
+                  - /url: https://www.coursera.org/courses?query=data%20science&topic=Data%20Science
+                  - text: Data Science
+              - listitem [ref=e837]:
+                - link [ref=e838]:
+                  - /url: https://www.coursera.org/courses?query=education&topic=Social%20Sciences
+                  - text: Education & Teaching
+              - listitem [ref=e839]:
+                - link [ref=e840]:
+                  - /url: https://www.coursera.org/courses?query=engineering
+                  - text: Engineering
+              - listitem [ref=e841]:
+                - link [ref=e842]:
+                  - /url: https://www.coursera.org/courses?query=finance&skills=Finance
+                  - text: Finance
+              - listitem [ref=e843]:
+                - link [ref=e844]:
+                  - /url: https://www.coursera.org/courses?query=healthcare
+                  - text: Healthcare
+              - listitem [ref=e845]:
+                - link [ref=e846]:
+                  - /url: https://www.coursera.org/courses?query=hr
+                  - text: Human Resources (HR)
+              - listitem [ref=e847]:
+                - link [ref=e848]:
+                  - /url: https://www.coursera.org/courses?query=it
+                  - text: Information Technology (IT)
+              - listitem [ref=e849]:
+                - link [ref=e850]:
+                  - /url: https://www.coursera.org/courses?query=marketing&skills=Marketing
+                  - text: Marketing
+          - generic [ref=e851]:
+            - heading [level=2] [ref=e852]: Career Resources
+            - list [ref=e853]:
+              - listitem [ref=e854]:
+                - link [ref=e855]:
+                  - /url: https://www.coursera.org/resources/career-quiz
+                  - text: Career Aptitude Test
+              - listitem [ref=e856]:
+                - link [ref=e857]:
+                  - /url: https://www.coursera.org/articles/strengths-and-weaknesses-interview
+                  - text: Examples of Strengths and Weaknesses for Job Interviews
+              - listitem [ref=e858]:
+                - link [ref=e859]:
+                  - /url: https://www.coursera.org/articles/high-income-skills
+                  - text: High-Income Skills to Learn
+              - listitem [ref=e860]:
+                - link [ref=e861]:
+                  - /url: https://www.coursera.org/articles/how-does-cryptocurrency-work
+                  - text: How Does Cryptocurrency Work?
+              - listitem [ref=e862]:
+                - link [ref=e863]:
+                  - /url: https://www.coursera.org/articles/tutorial-highlight-duplicates-google-sheets
+                  - text: How to Highlight Duplicates in Google Sheets
+              - listitem [ref=e864]:
+                - link [ref=e865]:
+                  - /url: https://www.coursera.org/articles/how-to-learn-artificial-intelligence
+                  - text: How to Learn Artificial Intelligence
+              - listitem [ref=e866]:
+                - link [ref=e867]:
+                  - /url: https://www.coursera.org/articles/popular-cybersecurity-certifications
+                  - text: Popular Cybersecurity Certifications
+              - listitem [ref=e868]:
+                - link [ref=e869]:
+                  - /url: https://www.coursera.org/articles/the-pmp-certification-a-guide-to-getting-started
+                  - text: Preparing for the PMP Certification
+              - listitem [ref=e870]:
+                - link [ref=e871]:
+                  - /url: https://www.coursera.org/articles/signs-you-will-get-the-job-after-interview
+                  - text: Signs You Will Get the Job After an Interview
+              - listitem [ref=e872]:
+                - link [ref=e873]:
+                  - /url: https://www.coursera.org/articles/what-is-artificial-intelligence
+                  - text: What Is Artificial Intelligence?
+          - generic [ref=e874]:
+            - heading [level=2] [ref=e875]: Coursera
+            - list [ref=e876]:
+              - listitem [ref=e877]:
+                - link [ref=e878]:
+                  - /url: /about
+                  - text: About
+              - listitem [ref=e879]:
+                - link [ref=e880]:
+                  - /url: /about/how-coursera-works/
+                  - text: What We Offer
+              - listitem [ref=e881]:
+                - link [ref=e882]:
+                  - /url: /about/leadership
+                  - text: Leadership
+              - listitem [ref=e883]:
+                - link [ref=e884]:
+                  - /url: https://careers.coursera.com/
+                  - text: Careers
+              - listitem [ref=e885]:
+                - link [ref=e886]:
+                  - /url: /browse
+                  - text: Catalog
+              - listitem [ref=e887]:
+                - link [ref=e888]:
+                  - /url: /courseraplus
+                  - text: Coursera Plus
+              - listitem [ref=e889]:
+                - link [ref=e890]:
+                  - /url: /professional-certificate
+                  - text: Professional Certificates
+              - listitem [ref=e891]:
+                - link [ref=e892]:
+                  - /url: /mastertrack
+                  - text: MasterTrack® Certificates
+              - listitem [ref=e893]:
+                - link [ref=e894]:
+                  - /url: /degrees
+                  - text: Degrees
+              - listitem [ref=e895]:
+                - link [ref=e896]:
+                  - /url: /business?utm_campaign=website&utm_content=corp-to-home-footer-for-enterprise&utm_medium=coursera&utm_source=enterprise
+                  - text: For Enterprise
+              - listitem [ref=e897]:
+                - link [ref=e898]:
+                  - /url: /government?utm_campaign=website&utm_content=corp-to-home-footer-for-government&utm_medium=coursera&utm_source=enterprise
+                  - text: For Government
+              - listitem [ref=e899]:
+                - link [ref=e900]:
+                  - /url: /campus?utm_campaign=website&utm_content=corp-to-home-footer-for-campus&utm_medium=coursera&utm_source=enterprise
+                  - text: For Campus
+              - listitem [ref=e901]:
+                - link [ref=e902]:
+                  - /url: https://partnerships.coursera.org/?utm_medium=coursera&utm_source=partnerships&utm_campaign=website&utm_content=corp-to-home-footer-become-a-partner
+                  - text: Become a Partner
+              - listitem [ref=e903]:
+                - link [ref=e904]:
+                  - /url: /social-impact
+                  - text: Social Impact
+              - listitem [ref=e905]:
+                - link [ref=e906]:
+                  - /url: https://www.coursera.org/courses?query=free
+                  - text: Free Courses
+              - listitem [ref=e907]:
+                - link [ref=e908]:
+                  - /url: https://airtable.com/appxSsG2Dz9CjSpF8/pagCDDP2Uinw59CNP/form?prefill_utm_source=product&prefill_utm_campaign=seo_footer&prefill_utm_medium=written
+                  - text: Share your Coursera learning story
+          - generic [ref=e909]:
+            - heading [level=2] [ref=e910]: Community
+            - list [ref=e911]:
+              - listitem [ref=e912]:
+                - link [ref=e913]:
+                  - /url: https://www.coursera.community
+                  - text: Learners
+              - listitem [ref=e914]:
+                - link [ref=e915]:
+                  - /url: https://www.coursera.org/partners
+                  - text: Partners
+              - listitem [ref=e916]:
+                - link [ref=e917]:
+                  - /url: https://www.coursera.support/s/article/360000152926-Become-a-Coursera-beta-tester
+                  - text: Beta Testers
+              - listitem [ref=e918]:
+                - link [ref=e919]:
+                  - /url: https://blog.coursera.org
+                  - text: Blog
+              - listitem [ref=e920]:
+                - link [ref=e921]:
+                  - /url: https://open.spotify.com/show/58M36bneU7REOofdPZxe6A
+                  - text: The Coursera Podcast
+              - listitem [ref=e922]:
+                - link [ref=e923]:
+                  - /url: https://medium.com/coursera-engineering
+                  - text: Tech Blog
+          - generic [ref=e924]:
+            - heading [level=2] [ref=e925]: More
+            - list [ref=e926]:
+              - listitem [ref=e927]:
+                - link [ref=e928]:
+                  - /url: /about/press
+                  - text: Press
+              - listitem [ref=e929]:
+                - link [ref=e930]:
+                  - /url: https://investor.coursera.com
+                  - text: Investors
+              - listitem [ref=e931]:
+                - link [ref=e932]:
+                  - /url: /about/terms
+                  - text: Terms
+              - listitem [ref=e933]:
+                - link [ref=e934]:
+                  - /url: /about/privacy
+                  - text: Privacy
+              - listitem [ref=e935]:
+                - link [ref=e936]:
+                  - /url: https://learner.coursera.help/hc
+                  - text: Help
+              - listitem [ref=e937]:
+                - link [ref=e938]:
+                  - /url: https://learner.coursera.help/hc/articles/360050668591-Accessibility-Statement
+                  - text: Accessibility
+              - listitem [ref=e939]:
+                - link [ref=e940]:
+                  - /url: /about/contact
+                  - text: Contact
+              - listitem [ref=e941]:
+                - link [ref=e942]:
+                  - /url: https://www.coursera.org/articles
+                  - text: Articles
+              - listitem [ref=e943]:
+                - link [ref=e944]:
+                  - /url: /directory
+                  - text: Directory
+              - listitem [ref=e945]:
+                - link [ref=e946]:
+                  - /url: /about/affiliates
+                  - text: Affiliates
+              - listitem [ref=e947]:
+                - link [ref=e948]:
+                  - /url: https://coursera_assets.s3.amazonaws.com/footer/Modern+Slavery+Statement+(approved+March+26%2C+2025).pdf
+                  - text: Modern Slavery Statement
+              - listitem [ref=e949]:
+                - link [ref=e950]:
+                  - /url: /about/cookies-manage
+                  - text: Cookies Preference Center
+          - generic [ref=e951]:
+            - generic [ref=e952]:
+              - link [ref=e953]:
+                - /url: https://itunes.apple.com/app/apple-store/id736535961?pt=2334150&ct=Coursera%20Web%20Promo%20Banner&mt=8
+                - img [ref=e956]
+              - link [ref=e957]:
+                - /url: http://play.google.com/store/apps/details?id=org.coursera.android
+                - img [ref=e960]
+            - img [ref=e964]
+          - generic [ref=e966]:
+            - generic [ref=e968]: © 2026 Coursera Inc. All rights reserved.
+            - list [ref=e970]:
+              - listitem [ref=e971]:
+                - link [ref=e972]:
+                  - /url: https://www.facebook.com/Coursera
+                  - img [ref=e975]
+              - listitem [ref=e976]:
+                - link [ref=e977]:
+                  - /url: https://www.linkedin.com/company/coursera
+                  - img [ref=e980]
+              - listitem [ref=e981]:
+                - link [ref=e982]:
+                  - /url: https://twitter.com/coursera
+                  - img [ref=e985]
+              - listitem [ref=e986]:
+                - link [ref=e987]:
+                  - /url: https://www.youtube.com/user/coursera
+                  - img [ref=e990]
+              - listitem [ref=e991]:
+                - link [ref=e992]:
+                  - /url: https://www.instagram.com/coursera/
+                  - img [ref=e995]
+              - listitem [ref=e996]:
+                - link [ref=e997]:
+                  - /url: https://www.tiktok.com/@coursera
+                  - img [ref=e1000]
+  - generic [ref=e1004]:
+    - heading "Language" [level=3] [ref=e1006]
+    - group "Filter by Language, Required" [ref=e1010]:
+      - generic [ref=e1011]:
+        - generic [ref=e1014]:
+          - img [ref=e1016]
+          - searchbox "Search by keyword" [ref=e1018]
+          - group
+        - generic [ref=e1022] [cursor=pointer]:
+          - generic [ref=e1024]:
+            - checkbox "French (4,187)" [checked] [ref=e1025]
+            - img [ref=e1026]
+          - generic [ref=e1031]:
+            - text: French
+            - generic [ref=e1032]: (4,187)
+        - generic [ref=e1034] [cursor=pointer]:
+          - generic [ref=e1036]:
+            - checkbox "English (8,569)" [ref=e1037]
+            - img [ref=e1038]
+          - generic [ref=e1042]:
+            - text: English
+            - generic [ref=e1043]: (8,569)
+        - generic [ref=e1045] [cursor=pointer]:
+          - generic [ref=e1047]:
+            - checkbox "Spanish (4,294)" [ref=e1048]
+            - img [ref=e1049]
+          - generic [ref=e1053]:
+            - text: Spanish
+            - generic [ref=e1054]: (4,294)
+        - generic [ref=e1056] [cursor=pointer]:
+          - generic [ref=e1058]:
+            - checkbox "Kazakh (4,249)" [ref=e1059]
+            - img [ref=e1060]
+          - generic [ref=e1064]:
+            - text: Kazakh
+            - generic [ref=e1065]: (4,249)
+        - generic [ref=e1067] [cursor=pointer]:
+          - generic [ref=e1069]:
+            - checkbox "German (4,081)" [ref=e1070]
+            - img [ref=e1071]
+          - generic [ref=e1075]:
+            - text: German
+            - generic [ref=e1076]: (4,081)
+        - generic [ref=e1078] [cursor=pointer]:
+          - generic [ref=e1080]:
+            - checkbox "Arabic (4,052)" [ref=e1081]
+            - img [ref=e1082]
+          - generic [ref=e1086]:
+            - text: Arabic
+            - generic [ref=e1087]: (4,052)
+        - generic [ref=e1089] [cursor=pointer]:
+          - generic [ref=e1091]:
+            - checkbox "Portuguese (2,859)" [ref=e1092]
+            - img [ref=e1093]
+          - generic [ref=e1097]:
+            - text: Portuguese
+            - generic [ref=e1098]: (2,859)
+        - generic [ref=e1100] [cursor=pointer]:
+          - generic [ref=e1102]:
+            - checkbox "Indonesian (2,835)" [ref=e1103]
+            - img [ref=e1104]
+          - generic [ref=e1108]:
+            - text: Indonesian
+            - generic [ref=e1109]: (2,835)
+        - generic [ref=e1111] [cursor=pointer]:
+          - generic [ref=e1113]:
+            - checkbox "Chinese (2,659)" [ref=e1114]
+            - img [ref=e1115]
+          - generic [ref=e1119]:
+            - text: Chinese
+            - generic [ref=e1120]: (2,659)
+        - generic [ref=e1122] [cursor=pointer]:
+          - generic [ref=e1124]:
+            - checkbox "Hungarian (2,558)" [ref=e1125]
+            - img [ref=e1126]
+          - generic [ref=e1130]:
+            - text: Hungarian
+            - generic [ref=e1131]: (2,558)
+        - generic [ref=e1133] [cursor=pointer]:
+          - generic [ref=e1135]:
+            - checkbox "Russian (2,523)" [ref=e1136]
+            - img [ref=e1137]
+          - generic [ref=e1141]:
+            - text: Russian
+            - generic [ref=e1142]: (2,523)
+        - generic [ref=e1144] [cursor=pointer]:
+          - generic [ref=e1146]:
+            - checkbox "Japanese (2,495)" [ref=e1147]
+            - img [ref=e1148]
+          - generic [ref=e1152]:
+            - text: Japanese
+            - generic [ref=e1153]: (2,495)
+        - generic [ref=e1155] [cursor=pointer]:
+          - generic [ref=e1157]:
+            - checkbox "Korean (2,469)" [ref=e1158]
+            - img [ref=e1159]
+          - generic [ref=e1163]:
+            - text: Korean
+            - generic [ref=e1164]: (2,469)
+        - generic [ref=e1166] [cursor=pointer]:
+          - generic [ref=e1168]:
+            - checkbox "Hindi (2,416)" [ref=e1169]
+            - img [ref=e1170]
+          - generic [ref=e1174]:
+            - text: Hindi
+            - generic [ref=e1175]: (2,416)
+        - generic [ref=e1177] [cursor=pointer]:
+          - generic [ref=e1179]:
+            - checkbox "Italian (2,385)" [ref=e1180]
+            - img [ref=e1181]
+          - generic [ref=e1185]:
+            - text: Italian
+            - generic [ref=e1186]: (2,385)
+        - generic [ref=e1188] [cursor=pointer]:
+          - generic [ref=e1190]:
+            - checkbox "Turkish (2,340)" [ref=e1191]
+            - img [ref=e1192]
+          - generic [ref=e1196]:
+            - text: Turkish
+            - generic [ref=e1197]: (2,340)
+        - generic [ref=e1199] [cursor=pointer]:
+          - generic [ref=e1201]:
+            - checkbox "Thai (2,294)" [ref=e1202]
+            - img [ref=e1203]
+          - generic [ref=e1207]:
+            - text: Thai
+            - generic [ref=e1208]: (2,294)
+        - generic [ref=e1210] [cursor=pointer]:
+          - generic [ref=e1212]:
+            - checkbox "Ukrainian (2,287)" [ref=e1213]
+            - img [ref=e1214]
+          - generic [ref=e1218]:
+            - text: Ukrainian
+            - generic [ref=e1219]: (2,287)
+        - generic [ref=e1221] [cursor=pointer]:
+          - generic [ref=e1223]:
+            - checkbox "Dutch (2,264)" [ref=e1224]
+            - img [ref=e1225]
+          - generic [ref=e1229]:
+            - text: Dutch
+            - generic [ref=e1230]: (2,264)
+        - generic [ref=e1232] [cursor=pointer]:
+          - generic [ref=e1234]:
+            - checkbox "Polish (2,261)" [ref=e1235]
+            - img [ref=e1236]
+          - generic [ref=e1240]:
+            - text: Polish
+            - generic [ref=e1241]: (2,261)
+        - generic [ref=e1243] [cursor=pointer]:
+          - generic [ref=e1245]:
+            - checkbox "Greek (2,259)" [ref=e1246]
+            - img [ref=e1247]
+          - generic [ref=e1251]:
+            - text: Greek
+            - generic [ref=e1252]: (2,259)
+        - generic [ref=e1254] [cursor=pointer]:
+          - generic [ref=e1256]:
+            - checkbox "Swedish (2,244)" [ref=e1257]
+            - img [ref=e1258]
+          - generic [ref=e1262]:
+            - text: Swedish
+            - generic [ref=e1263]: (2,244)
+        - generic [ref=e1265] [cursor=pointer]:
+          - generic [ref=e1267]:
+            - checkbox "Uzbek (1,811)" [ref=e1268]
+            - img [ref=e1269]
+          - generic [ref=e1273]:
+            - text: Uzbek
+            - generic [ref=e1274]: (1,811)
+        - generic [ref=e1276] [cursor=pointer]:
+          - generic [ref=e1278]:
+            - checkbox "Pushto (1,655)" [ref=e1279]
+            - img [ref=e1280]
+          - generic [ref=e1284]:
+            - text: Pushto
+            - generic [ref=e1285]: (1,655)
+        - generic [ref=e1287] [cursor=pointer]:
+          - generic [ref=e1289]:
+            - checkbox "Vietnamese (1,638)" [ref=e1290]
+            - img [ref=e1291]
+          - generic [ref=e1295]:
+            - text: Vietnamese
+            - generic [ref=e1296]: (1,638)
+        - generic [ref=e1298] [cursor=pointer]:
+          - generic [ref=e1300]:
+            - checkbox "Azerbaijani (1,384)" [ref=e1301]
+            - img [ref=e1302]
+          - generic [ref=e1306]:
+            - text: Azerbaijani
+            - generic [ref=e1307]: (1,384)
+        - generic [ref=e1309] [cursor=pointer]:
+          - generic [ref=e1311]:
+            - checkbox "Urdu (1,359)" [ref=e1312]
+            - img [ref=e1313]
+          - generic [ref=e1317]:
+            - text: Urdu
+            - generic [ref=e1318]: (1,359)
+        - generic [ref=e1320] [cursor=pointer]:
+          - generic [ref=e1322]:
+            - checkbox "Bengali (1,351)" [ref=e1323]
+            - img [ref=e1324]
+          - generic [ref=e1328]:
+            - text: Bengali
+            - generic [ref=e1329]: (1,351)
+        - generic [ref=e1331] [cursor=pointer]:
+          - generic [ref=e1333]:
+            - checkbox "Oriya (244)" [ref=e1334]
+            - img [ref=e1335]
+          - generic [ref=e1339]:
+            - text: Oriya
+            - generic [ref=e1340]: (244)
+        - generic [ref=e1342] [cursor=pointer]:
+          - generic [ref=e1344]:
+            - checkbox "Malay (193)" [ref=e1345]
+            - img [ref=e1346]
+          - generic [ref=e1350]:
+            - text: Malay
+            - generic [ref=e1351]: (193)
+        - generic [ref=e1353] [cursor=pointer]:
+          - generic [ref=e1355]:
+            - checkbox "Haitian (Haitian Creole) (89)" [ref=e1356]
+            - img [ref=e1357]
+          - generic [ref=e1361]:
+            - text: Haitian (Haitian Creole)
+            - generic [ref=e1362]: (89)
+        - generic [ref=e1364] [cursor=pointer]:
+          - generic [ref=e1366]:
+            - checkbox "Persian (65)" [ref=e1367]
+            - img [ref=e1368]
+          - generic [ref=e1372]:
+            - text: Persian
+            - generic [ref=e1373]: (65)
+        - generic [ref=e1375] [cursor=pointer]:
+          - generic [ref=e1377]:
+            - checkbox "Khmer (38)" [ref=e1378]
+            - img [ref=e1379]
+          - generic [ref=e1383]:
+            - text: Khmer
+            - generic [ref=e1384]: (38)
+        - generic [ref=e1386] [cursor=pointer]:
+          - generic [ref=e1388]:
+            - checkbox "Romanian (31)" [ref=e1389]
+            - img [ref=e1390]
+          - generic [ref=e1394]:
+            - text: Romanian
+            - generic [ref=e1395]: (31)
+        - generic [ref=e1397] [cursor=pointer]:
+          - generic [ref=e1399]:
+            - checkbox "Hebrew (28)" [ref=e1400]
+            - img [ref=e1401]
+          - generic [ref=e1405]:
+            - text: Hebrew
+            - generic [ref=e1406]: (28)
+        - generic [ref=e1408] [cursor=pointer]:
+          - generic [ref=e1410]:
+            - checkbox "Serbian (24)" [ref=e1411]
+            - img [ref=e1412]
+          - generic [ref=e1416]:
+            - text: Serbian
+            - generic [ref=e1417]: (24)
+        - generic [ref=e1419] [cursor=pointer]:
+          - generic [ref=e1421]:
+            - checkbox "Afrikaans (19)" [ref=e1422]
+            - img [ref=e1423]
+          - generic [ref=e1427]:
+            - text: Afrikaans
+            - generic [ref=e1428]: (19)
+        - generic [ref=e1430] [cursor=pointer]:
+          - generic [ref=e1432]:
+            - checkbox "Javanese (17)" [ref=e1433]
+            - img [ref=e1434]
+          - generic [ref=e1438]:
+            - text: Javanese
+            - generic [ref=e1439]: (17)
+        - generic [ref=e1441] [cursor=pointer]:
+          - generic [ref=e1443]:
+            - checkbox "Tamil (14)" [ref=e1444]
+            - img [ref=e1445]
+          - generic [ref=e1449]:
+            - text: Tamil
+            - generic [ref=e1450]: (14)
+        - generic [ref=e1452] [cursor=pointer]:
+          - generic [ref=e1454]:
+            - checkbox "Catalan (13)" [ref=e1455]
+            - img [ref=e1456]
+          - generic [ref=e1460]:
+            - text: Catalan
+            - generic [ref=e1461]: (13)
+        - generic [ref=e1463] [cursor=pointer]:
+          - generic [ref=e1465]:
+            - checkbox "Estonian (9)" [ref=e1466]
+            - img [ref=e1467]
+          - generic [ref=e1471]:
+            - text: Estonian
+            - generic [ref=e1472]: (9)
+        - generic [ref=e1474] [cursor=pointer]:
+          - generic [ref=e1476]:
+            - checkbox "Mongolian (8)" [ref=e1477]
+            - img [ref=e1478]
+          - generic [ref=e1482]:
+            - text: Mongolian
+            - generic [ref=e1483]: (8)
+        - generic [ref=e1485] [cursor=pointer]:
+          - generic [ref=e1487]:
+            - checkbox "Slovak (7)" [ref=e1488]
+            - img [ref=e1489]
+          - generic [ref=e1493]:
+            - text: Slovak
+            - generic [ref=e1494]: (7)
+        - generic [ref=e1496] [cursor=pointer]:
+          - generic [ref=e1498]:
+            - checkbox "Czech (6)" [ref=e1499]
+            - img [ref=e1500]
+          - generic [ref=e1504]:
+            - text: Czech
+            - generic [ref=e1505]: (6)
+        - generic [ref=e1507] [cursor=pointer]:
+          - generic [ref=e1509]:
+            - checkbox "Telugu (6)" [ref=e1510]
+            - img [ref=e1511]
+          - generic [ref=e1515]:
+            - text: Telugu
+            - generic [ref=e1516]: (6)
+        - generic [ref=e1518] [cursor=pointer]:
+          - generic [ref=e1520]:
+            - checkbox "Albanian (5)" [ref=e1521]
+            - img [ref=e1522]
+          - generic [ref=e1526]:
+            - text: Albanian
+            - generic [ref=e1527]: (5)
+        - generic [ref=e1529] [cursor=pointer]:
+          - generic [ref=e1531]:
+            - checkbox "Georgian (5)" [ref=e1532]
+            - img [ref=e1533]
+          - generic [ref=e1537]:
+            - text: Georgian
+            - generic [ref=e1538]: (5)
+        - generic [ref=e1540] [cursor=pointer]:
+          - generic [ref=e1542]:
+            - checkbox "Lithuanian (3)" [ref=e1543]
+            - img [ref=e1544]
+          - generic [ref=e1548]:
+            - text: Lithuanian
+            - generic [ref=e1549]: (3)
+        - generic [ref=e1551] [cursor=pointer]:
+          - generic [ref=e1553]:
+            - checkbox "Bulgarian (2)" [ref=e1554]
+            - img [ref=e1555]
+          - generic [ref=e1559]:
+            - text: Bulgarian
+            - generic [ref=e1560]: (2)
+        - generic [ref=e1562] [cursor=pointer]:
+          - generic [ref=e1564]:
+            - checkbox "Burmese (2)" [ref=e1565]
+            - img [ref=e1566]
+          - generic [ref=e1570]:
+            - text: Burmese
+            - generic [ref=e1571]: (2)
+        - generic [ref=e1573] [cursor=pointer]:
+          - generic [ref=e1575]:
+            - checkbox "Croatian (2)" [ref=e1576]
+            - img [ref=e1577]
+          - generic [ref=e1581]:
+            - text: Croatian
+            - generic [ref=e1582]: (2)
+        - generic [ref=e1584] [cursor=pointer]:
+          - generic [ref=e1586]:
+            - checkbox "Marathi (2)" [ref=e1587]
+            - img [ref=e1588]
+          - generic [ref=e1592]:
+            - text: Marathi
+            - generic [ref=e1593]: (2)
+        - generic [ref=e1595] [cursor=pointer]:
+          - generic [ref=e1597]:
+            - checkbox "Nepali (2)" [ref=e1598]
+            - img [ref=e1599]
+          - generic [ref=e1603]:
+            - text: Nepali
+            - generic [ref=e1604]: (2)
+        - generic [ref=e1606] [cursor=pointer]:
+          - generic [ref=e1608]:
+            - checkbox "Kinyarwanda (1)" [ref=e1609]
+            - img [ref=e1610]
+          - generic [ref=e1614]:
+            - text: Kinyarwanda
+            - generic [ref=e1615]: (1)
+        - generic [ref=e1617] [cursor=pointer]:
+          - generic [ref=e1619]:
+            - checkbox "Latvian (1)" [ref=e1620]
+            - img [ref=e1621]
+          - generic [ref=e1625]:
+            - text: Latvian
+            - generic [ref=e1626]: (1)
+        - generic [ref=e1628] [cursor=pointer]:
+          - generic [ref=e1630]:
+            - checkbox "Macedonian (1)" [ref=e1631]
+            - img [ref=e1632]
+          - generic [ref=e1636]:
+            - text: Macedonian
+            - generic [ref=e1637]: (1)
+        - generic [ref=e1639] [cursor=pointer]:
+          - generic [ref=e1641]:
+            - checkbox "Swahili (1)" [ref=e1642]
+            - img [ref=e1643]
+          - generic [ref=e1647]:
+            - text: Swahili
+            - generic [ref=e1648]: (1)
+        - generic [ref=e1650] [cursor=pointer]:
+          - generic [ref=e1652]:
+            - checkbox "Tagalog (1)" [ref=e1653]
+            - img [ref=e1654]
+          - generic [ref=e1658]:
+            - text: Tagalog
+            - generic [ref=e1659]: (1)
+    - generic [ref=e1662]:
+      - button "View" [active] [ref=e1664] [cursor=pointer]:
+        - generic [ref=e1665]: View
+      - button "Clear All" [ref=e1667] [cursor=pointer]:
+        - generic [ref=e1668]: Clear All
+```

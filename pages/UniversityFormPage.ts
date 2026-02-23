@@ -3,7 +3,7 @@ import testData from '../testdata/testdata.json';
 
 export class UniversityFormPage {
   constructor(private page: Page) {}
-
+ //data-driven framework
  async fillForm() {
   const data = testData.universityForm;
 
@@ -32,6 +32,9 @@ export class UniversityFormPage {
   }
 }
 
+
+
+//------------------------------
 
 // import { Page, expect } from '@playwright/test';
 // import testData from '../testdata/testdata.json';

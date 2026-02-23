@@ -1,4 +1,4 @@
-import { BrowserContext, Page } from '@playwright/test';
+import { BrowserContext, Page ,expect } from '@playwright/test';
 import { test } from '../fixtures/test-fixture';
 import { HomePage } from '../pages/HomePage';
 import { SearchPage } from '../pages/SearchPage';
@@ -79,6 +79,7 @@ test('Search: read top 2 course cards', async () => {
           hours: raw.hours ?? '',
         };
         Logger.log(`Course: ${details.name}, Rating: ${details.rating}, Hours: ${details.hours}`);
+        expect(details.name.toLowerCase()).toContain(testData.search.courseName.toLowerCase());
       } catch (innerError) {
         Logger.error(`Error reading course card ${i}: ${(innerError as Error).message}`);
         // continue loop even if one card fails

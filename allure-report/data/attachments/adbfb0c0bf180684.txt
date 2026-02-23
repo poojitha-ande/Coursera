@@ -1,0 +1,4 @@
+[LOG]: Scenario started4
+[LOG]: Single learning program: ₹1,699
+[LOG]: Coursera Plus Monthly: ₹2,099
+[LOG]: Coursera Plus Annual: ₹13,999
